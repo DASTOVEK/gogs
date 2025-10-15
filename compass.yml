@@ -1,0 +1,13 @@
+name: gogs
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/7125dc46-4fb0-484f-8d19-838f479534b1
+description: Gogs is a painless self-hosted Git service
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
